@@ -1,8 +1,8 @@
 # Metal Sheet Thickness & Alignment Gantry
 
-Built for **Hardware Hackathon 4.0** at KCG College of Technology (hosted by PCB Cupid). This repository holds the mechanical, PCB, firmware, and media files for a prototype X-Y gantry that inspects and aligns metal sheets against thickness and dimension tolerances cite: 5, 6, 10, 12, 13.
+Built for **Hardware Hackathon 4.0** at KCG College of Technology (hosted by PCB Cupid). This repository holds the mechanical, PCB, firmware, and media files for a prototype X-Y gantry that inspects and aligns metal sheets against thickness and dimension tolerances.
 
-- **Live Dashboard:** https://plateform-dashboard.onrender.com (hosted separately from this repository) cite: 4, 5, 6
+- **Live Dashboard:** https://plateform-dashboard.onrender.com (hosted separately from this repository)
 
 ## Prototype vs. Concept Video
 
